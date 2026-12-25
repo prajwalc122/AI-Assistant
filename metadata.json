@@ -1,0 +1,6 @@
+{
+  "name": "MARK LVIII",
+  "description": "Personal AI assistant and Android/FastAPI conversion studio for MARK LVIII.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ninja</string>
+    <string name="app_identity">Personal AI Assistant</string>
+    <string name="notification_channel_name">Ninja Assistant</string>
+    <string name="notification_channel_desc">Reminders and assistant alerts</string>
+    <string name="accessibility_service_description">Lets Ninja type search queries, tap buttons, and send messages inside other apps when you give a voice command.</string>
+</resources>

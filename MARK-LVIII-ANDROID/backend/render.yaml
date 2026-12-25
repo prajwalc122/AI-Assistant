@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: ninja-backend
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: BACKEND_AUTH_TOKEN
+        generateValue: true
+      - key: ASSISTANT_NAME
+        value: Ninja
+      - key: DEFAULT_MODEL
+        value: gemini-2.5-flash
+      - key: FAST_MODEL
+        value: gemini-2.5-flash-lite
+      - key: ALLOWED_ORIGINS
+        value: "*"
+      - key: DATABASE_PATH
+        value: /tmp/mark_lviii.db
